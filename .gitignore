@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+guardrails-lab-venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# AWS & Secrets
+.env
+*.pem
+*.key
+credentials
+config
+guardrail_config.json  # Contains your guardrail ID
+
+# Logs & Reports
+*.log
+logs/
+guardrail_test_report_*.json
+
+# Test outputs
+test_results/
+screenshots/
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+.cache/
